@@ -1,0 +1,15 @@
+name: aws-s3-backend
+description: Pulumi project using S3 remote state backend (bucket-testing-10)
+runtime:
+  name: python
+  options:
+    toolchain: pip
+    virtualenv: venv
+
+# Store Pulumi state in S3 instead of Pulumi Cloud.
+# The bucket must exist before running `pulumi stack init`.
+# Initialize the stack with:
+#   export PULUMI_CONFIG_PASSPHRASE="<your-passphrase>"
+#   pulumi stack init dev
+backend:
+  url: s3://bucket-testing-10?region=us-east-1
