@@ -1,0 +1,11 @@
+name: oci-object-storage
+description: OCI Object Storage bucket managed with Pulumi
+runtime:
+  name: python
+  options:
+    toolchain: pip
+    virtualenv: venv
+config:
+  pulumi:tags:
+    value:
+      pulumi:template: python
