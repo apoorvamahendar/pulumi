@@ -1,0 +1,3 @@
+environment:
+  - oci/credentials
+  - oci-1/oci-1
